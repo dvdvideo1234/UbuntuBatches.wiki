@@ -2,28 +2,25 @@
 
 As some of you may know I an supporting a MaNGOS WoW server installation bash
 script on Ubuntu/Debian. I always do prefer running my WoW server on a virtual
-machine, so everything can become easy as pie when you mes it up :D
+machine, so everything can become easy as pie when you mess it up :D
 
 The thing we will need:
 
-1. Ubuntu OS: ( https://www.ubuntu.com/download/desktop )
-(Ubuntu 16.04 x32 or x64) This is so called "GUEST OS"
+#### 1. [Ubuntu OS][ref-Ubuntu]: Ubuntu LTS x32 or x64 This is so-called `GUEST OS`
 
-2. Oracle virtual box: ( https://www.virtualbox.org/wiki/Downloads )
-( Depending on your host. I am gonna install it for Windows my "HOST OS" )
+#### 2. [Oracle virtual box][ref-VB]: Depending on your host ( VirtualBox #VERSION# platform packages ) I am gonna install it for Windows my `HOST OS`
 
-3. Oracle VB additions: "VirtualBox #VERSION# Oracle VM VirtualBox Extension Pack"
-( Click on the link that says this in [2] )
+#### 3. Oracle VB additions: Independent of the host ( VirtualBox #VERSION# Oracle VM VirtualBox Extension Pack )
 
-First download all the stuff above and save it to folder of choice ( I am gonna call it "INSTALL" ).
-Go to your INSTALL folder and open the virtual box to install it. This is pretty straight forward,
+First download all the stuff above and save it to a folder of choice ( I am gonna call it <INSTALL> ).
+Go to your <INSTALL> folder and open the virtual box to install it. This is pretty straightforward,
 though if you do not like where your virtual machine HDDs are stored, you can always change it by
-( File -> Preferences -> [Left list] General -> Default Machine folder ). I prefer mine
-in "E:\VirtualMachines".
+`File -> Preferences -> [Left list] General -> Default Machine folder`. I prefer mine
+in `E:\VirtualMachines`.
 
-Now we need to install the extensions. Go to ( File -> Preferences -> [Left list] Extensions ->
-Extension packages -> The little arrow-down button ). It will prompt you to browse for your extension.
-Give it the file downloaded file in point [3].
+Now we need to install the extensions. Go to `File -> Preferences -> [Left list] Extensions ->
+Extension packages -> The little arrow-down button`. It will prompt you to browse for your extension pack.
+Give it the file downloaded file in point [ref-3].
 
 We are now done, so go ahead and create a virtual machine.
 Name it whatever you like but keep it consistent ( I used "Ubuntu 16.04 WoW x64" ). The type must be
@@ -58,16 +55,16 @@ We are now going to configure the system, so click on (System).
     Enable PAE/NX checked
   Tab (Acceleration): Check all the check-boxes and set interface to default.
 Configuring the (Display)
-  Tab (Screen)
+  * Tab (Screen)
     Video memory: 128 or 64 MB is quite good
-    Monitor count: How many monitors is it displayed in. I use one of my two.
+    Monitor count: How many monitors are it displayed in. I use one of my two.
   Do not mess with the other tabs :D
 Configuring the (Storage). Here you will have a storage tree with IDE and SATA.
 Go ahead and delete the IDE controller (Right-click->Delete or Del), then add a CD
 drive to the SATA controller by clicking the CD icon with the green plus sign.
-A prompt will appear for media selection. Click "Chose Disk" and insert the ISO
+A prompt will appear for media selection. Click "Choose Disk" and insert the ISO
 downloaded in [1].
-Configure adapter one of the network tab to bridged if you have a second network
+Configure adapter one of the network tab to bridge if you have a second network
 card and you want your server to run on it or NAT if you don't. I am gonna use
 "Intel Pro 1000 MT Desktop (82540EM)" as Ubuntu takes it without any drivers.
 
@@ -110,5 +107,7 @@ the continued MaNGOS project maps installation procedure here:
 You are practically done ;). Have fun playing in your private server. 
 
 [ref-script]: https://github.com/dvdvideo1234/UbuntuBatches/tree/master/MaNGOS
-[ref-VB]: https://www.virtualbox.org/
+[ref-VB]: https://www.virtualbox.org/wiki/Downloads
 [fer-VBdeps]: https://github.com/dvdvideo1234/UbuntuBatches/tree/master/VirtualBox
+[ref-Ubuntu]: https://www.ubuntu.com/download/desktop
+[ref-VBindex]: https://download.virtualbox.org/virtualbox/
