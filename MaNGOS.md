@@ -1,4 +1,4 @@
- Today I will teach you how to install MaNGOS on Ubuntu virtual box.
+### Today I will teach you how to install MaNGOS on Ubuntu virtual box.
 
 As some of you may know I an supporting a MaNGOS WoW server installation bash
 script on Ubuntu/Debian. I always do prefer running my WoW server on a virtual
@@ -72,11 +72,13 @@ Name it whatever you like but keep it consistent. I used `Ubuntu WoW x64`. The t
  > from the CD in [point 1][ref-1]. When you see the desktop showing for the first time,
  > open the [software sources][ref-UbuntuSources] and on `Download from` drop-down menu chose `Main server` then `Reload`.
 
-Open the terminal and type "apt-get update".
+Open the terminal and type `sudo apt-get update`.
 After this, you must install [VB dependencies][ref-VBdeps]. I also have
 a script for that purpose, so download [the script][ref-VBdeps] to your home folder and
-start it. It will install all the VB dependencies `Do you want to install dependencies [y/n]? y`.
-Beware there will be restart needed if you chose to run the update manager `Do you want to run force-update [y/n]? y`.  
+start it. It will install all the VB dependencies  
+`Do you want to install dependencies [y/n]? y`.
+Beware there will be restart needed if you chose to run the update manager  
+`Do you want to run force-update [y/n]? y`.  
 
 Now install the [VB addition CD provided by Oracle][ref-VB] by clicking
 `Devices->Insert Guest Addition CD Image..` and hit the run button. Authorize it to proceed
@@ -85,15 +87,16 @@ copy-paste and all needed VB hardware support.
 
 We are finally here to install MaNGOS from source.
 I have a script dedicated to this [here][ref-script], so download [the script][ref-script] to
-your folder of choice ( I will call it `SEVER` ), mark it as executable `sudo chmod +x config.sh` and run it.
-The title `TITLE` that you chose will be installed
+your folder of choice ( I will call it `SEVER` ), mark it as executable  
+`sudo chmod +x config.sh` and run it. The title `TITLE` that you chose will be installed
 in the `SERVER/TITLE`. directory. Now follow the console prompt and answer the questions seen.
 If you are not using a proxy, answer `Are you using a proxy [n or <proxy:port>] ?` with `n`
-The script supports from vanilla to WotLK WoW.  
+The script supports from vanilla to WotLK WoW. The script is designed to be automatic, so you do not need to [change anything manually][ref-Manually].
   
 After the installation is done. It will compile and install the MaNGOS WoW server.
 and you must extract and install the `maps` and `vmaps` yourself, so please follow
 the continued MaNGOS project [maps installation procedure here][ref-MangosInstall].
+If you are using a windows machine, just copy map extractor to your cliend and start the process.
 
 You are practically done ;). Have fun playing in your private server. 
 
@@ -107,3 +110,4 @@ You are practically done ;). Have fun playing in your private server.
 [ref-2]: https://github.com/dvdvideo1234/UbuntuBatches/wiki/MaNGOS#2-oracle-virtual-box-depending-on-your-host--virtualbox-version-platform-packages--i-am-gonna-install-it-for-windows-my-host-os
 [ref-3]: https://github.com/dvdvideo1234/UbuntuBatches/wiki/MaNGOS#3-oracle-vb-additions-independent-of-the-host--virtualbox-version-oracle-vm-virtualbox-extension-pack-
 [ref-UbuntuSources]: https://help.ubuntu.com/community/Repositories/Ubuntu
+[ref-Manually]: https://jes.al/public/wp-content/uploads/meme2.jpg
