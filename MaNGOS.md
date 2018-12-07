@@ -79,25 +79,25 @@ and on "Download from" drop down menu chose "Main server" then "Reload".
 
 Open the terminal and type "apt-get update".
 
-After this, you must install [VB dependencies](ref-VBdeps). I also have
+After this, you must install [VB dependencies][ref-VBdeps]. I also have
 a script for that purpose:
 
 
 
-Download [the script](ref-VBdeps) to your home folder and start it. It will install all
+Download [the script][ref-VBdeps] to your home folder and start it. It will install all
 the VB dependencies (Do you want to install dependencies [y/n]? y).
 Beware there will be restart needed if you chose to run the update manager
 (Do you want to run force-update [y/n]? y).
 
-Now install the [VB addition CD provided by Oracle](ref-VB) by clicking
+Now install the [VB addition CD provided by Oracle][ref-VB] by clicking
 (Devices->Insert Guest Addition CD Image..) and hit the run button. Authorize it to proceed
 and follow the console prompt. After the installation, you will have bi-directional
 copy-paste and all needed VB hardware support.
 
 We are finally here to install MaNGOS from source.
-I have a script dedicated to this [here](ref-script).
+I have a script dedicated to this [here][ref-script].
 
-Download [the script](ref-script) to your folder of choice ( I will call it <SEVER> ), mark it as
+Download [the script][ref-script] to your folder of choice ( I will call it <SEVER> ), mark it as
 executable (sudo chmod +x config.sh) and run it. The title <TITLE> that you chose will be installed
 in the `<SERVER>/<TITLE>`. directory. Now follow the console prompt and answer the questions seen.
 If you are not using a proxy, answer `Are you using a proxy [n or <proxy:port>] ?` with `n`
