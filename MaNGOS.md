@@ -20,11 +20,11 @@ in `E:\VirtualMachines`.
 
 Now we need to install the extensions. Go to `File -> Preferences -> [Left list] Extensions ->
 Extension packages -> The little arrow-down button`. It will prompt you to browse for your extension pack.
-Give it the file downloaded file in point [3][ref-3].
+Give it the file downloaded file in [point 3][ref-3].
 
 We are now done, so go ahead and create a virtual machine.
 Name it whatever you like but keep it consistent. I used `Ubuntu WoW x64`. The type must be
-`Linux` and the version `Ubuntu` `x32` or `x64` depending on pint [ref-1]. Click `Next`
+`Linux` and the version `Ubuntu` `x32` or `x64` depending on [point 1][ref-1]. Click `Next`
 1. Memory
   > This screen is used to set the memory
   > Press `Ctrl + Shift + Esc` to open the task manager and view how much RAM do you have free.
