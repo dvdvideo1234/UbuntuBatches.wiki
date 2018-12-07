@@ -43,10 +43,10 @@ Name it whatever you like but keep it consistent. I used `Ubuntu WoW x64`. The t
 6. Settings
  * We are now going to configure the system, so click on (System).
     1. Tab (Motherboard)
-     > Boot order: 1) Optical, 2) HDD
-     > Chipset: PIIX3
-     > Pointing device: USB tablet
-     > Extended features: Check only (I/O APIC), (Hardware Clock in UTC Time)
+     * Boot order: 1) Optical, 2) HDD
+     * Chipset: PIIX3
+     * Pointing device: USB tablet
+     * Extended features: Check only (I/O APIC), (Hardware Clock in UTC Time)
   Tab (Processor)
     Processor: Give it all CPUs available
     Execution cap: Never go all the way up to 100. I keep it at 70%
