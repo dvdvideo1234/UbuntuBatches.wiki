@@ -20,7 +20,7 @@ in `E:\VirtualMachines`.
 
 Now we need to install the extensions. Go to `File -> Preferences -> [Left list] Extensions ->
 Extension packages -> The little arrow-down button`. It will prompt you to browse for your extension pack.
-Give it the file downloaded file in point [ref-3].
+Give it the file downloaded file in point [3][ref-3].
 
 We are now done, so go ahead and create a virtual machine.
 Name it whatever you like but keep it consistent. I used `Ubuntu WoW x64`. The type must be
@@ -41,69 +41,63 @@ Name it whatever you like but keep it consistent. I used `Ubuntu WoW x64`. The t
   > I personally use the name, which I create my VMs with ( In our case `Ubuntu WoW x64` )
   > and the limit which the virtual HDD should never exceed.
 6. Settings
- * We are now going to configure the system, so click on (System).
-    1. Tab (Motherboard)
-     * Boot order: 1) Optical, 2) HDD
-     * Chipset: PIIX3
-     * Pointing device: USB tablet
-     * Extended features: Check only (I/O APIC), (Hardware Clock in UTC Time)
-  Tab (Processor)
-    Processor: Give it all CPUs available
-    Execution cap: Never go all the way up to 100. I keep it at 70%
-    Enable PAE/NX checked
-  Tab (Acceleration): Check all the check-boxes and set interface to default.
-Configuring the (Display)
-  * Tab (Screen)
-    Video memory: 128 or 64 MB is quite good
-    Monitor count: How many monitors are it displayed in. I use one of my two.
-  Do not mess with the other tabs :D
-Configuring the (Storage). Here you will have a storage tree with IDE and SATA.
-Go ahead and delete the IDE controller (Right-click->Delete or Del), then add a CD
-drive to the SATA controller by clicking the CD icon with the green plus sign.
-A prompt will appear for media selection. Click "Choose Disk" and insert the ISO
-downloaded in [1].
-Configure adapter one of the network tab to bridge if you have a second network
-card and you want your server to run on it or NAT if you don't. I am gonna use
-"Intel Pro 1000 MT Desktop (82540EM)" as Ubuntu takes it without any drivers.
-
-Now Click "OK" on the settings window to apply your changes to the Ubuntu VM.
-Start it and follow the Ubuntu installation. until you install the Ubuntu OS
-from the CD in [1]. When you see the desktop showing for the first time,
-open the software sources ( https://help.ubuntu.com/community/Repositories/Ubuntu )
-and on "Download from" drop down menu chose "Main server" then "Reload".
+ * System
+    1. Tab `Motherboard`
+      * Boot order: 1) Optical, 2) HDD
+      * Chipset: PIIX3
+      * Pointing device: USB tablet
+      * Extended features: Check only (I/O APIC), (Hardware Clock in UTC Time)
+    2. Tab `Processor`
+      * Processor: Give it all CPUs available
+      * Execution cap: Never go all the way up to 100. I keep it at 70%
+      * Enable PAE/NX checked
+    3. Tab `Acceleration`: Check all the check-boxes and set the interface to default.
+ * Display
+    1. Tab `Screen`
+      * Video memory: 128 or 64 MB is quite good
+      * Monitor count: How many monitors are it displayed in. I use one of my two.
+      * Do not mess with the other tabs :D
+ * Storage
+ > Here you will have a storage tree with IDE and SATA.
+ > Go ahead and delete the IDE controller (Right-click->Delete or Del), then add a CD
+ > drive to the SATA controller by clicking the CD icon with the green plus sign.
+ > A prompt will appear for media selection. Click `Choose Disk` and insert the ISO
+ > downloaded in [1][ref-1].
+ * Network
+ > Configure adapter one of the network tab to bridge if you
+ > have a second network card and you want your server to run on it or NAT if you don't.
+ > I am gonna use `Intel Pro 1000 MT Desktop (82540EM)` as Ubuntu takes it without any drivers.
+ > Now Click `OK` on the settings window to apply your changes to the Ubuntu VM.
+ > Start it and follow the Ubuntu installation. until you install the Ubuntu OS
+ > from the CD in [1][ref-1]. When you see the desktop showing for the first time,
+ > open the [software sources][ref-UbuntuSources] and on `Download from` drop-down menu chose `Main server` then `Reload`.
 
 Open the terminal and type "apt-get update".
-
 After this, you must install [VB dependencies][ref-VBdeps]. I also have
-a script for that purpose:
-
-
-
-Download [the script][ref-VBdeps] to your home folder and start it. It will install all
-the VB dependencies (Do you want to install dependencies [y/n]? y).
-Beware there will be restart needed if you chose to run the update manager
-(Do you want to run force-update [y/n]? y).
+a script for that purpose, so download [the script][ref-VBdeps] to your home folder and
+start it. It will install all the VB dependencies `Do you want to install dependencies [y/n]? y`.
+Beware there will be restart needed if you chose to run the update manager `Do you want to run force-update [y/n]? y`.  
 
 Now install the [VB addition CD provided by Oracle][ref-VB] by clicking
-(Devices->Insert Guest Addition CD Image..) and hit the run button. Authorize it to proceed
+`Devices->Insert Guest Addition CD Image..` and hit the run button. Authorize it to proceed
 and follow the console prompt. After the installation, you will have bi-directional
 copy-paste and all needed VB hardware support.
 
 We are finally here to install MaNGOS from source.
-I have a script dedicated to this [here][ref-script].
-
-Download [the script][ref-script] to your folder of choice ( I will call it <SEVER> ), mark it as
-executable (sudo chmod +x config.sh) and run it. The title <TITLE> that you chose will be installed
-in the `<SERVER>/<TITLE>`. directory. Now follow the console prompt and answer the questions seen.
+I have a script dedicated to this [here][ref-script], so download [the script][ref-script] to
+your folder of choice ( I will call it `SEVER` ), mark it as executable `sudo chmod +x config.sh` and run it.
+The title `TITLE` that you chose will be installed
+in the `SERVER/TITLE`. directory. Now follow the console prompt and answer the questions seen.
 If you are not using a proxy, answer `Are you using a proxy [n or <proxy:port>] ?` with `n`
-The script supports vanilla WoW too.
-
+The script supports from vanilla to WotLK WoW.  
+  
 After the installation is done. It will compile and install the MaNGOS WoW server.
-and you must extract and install the maps and `vmaps` yourself, so please follow
-the continued MaNGOS project maps installation procedure here:
+and you must extract and install the `maps` and `vmaps` yourself, so please follow
+the continued MaNGOS project [maps installation procedure here][ref-MangosInstall].
 
 You are practically done ;). Have fun playing in your private server. 
 
+[ref-MangosInstall]: https://github.com/cmangos/issues/wiki/Installation-Instructions
 [ref-script]: https://github.com/dvdvideo1234/UbuntuBatches/tree/master/MaNGOS
 [ref-VB]: https://www.virtualbox.org/wiki/Downloads
 [fer-VBdeps]: https://github.com/dvdvideo1234/UbuntuBatches/tree/master/VirtualBox
@@ -112,3 +106,4 @@ You are practically done ;). Have fun playing in your private server.
 [ref-1]: https://github.com/dvdvideo1234/UbuntuBatches/wiki/MaNGOS#1-ubuntu-os-ubuntu-lts-x32-or-x64-this-is-so-called-guest-os
 [ref-2]: https://github.com/dvdvideo1234/UbuntuBatches/wiki/MaNGOS#2-oracle-virtual-box-depending-on-your-host--virtualbox-version-platform-packages--i-am-gonna-install-it-for-windows-my-host-os
 [ref-3]: https://github.com/dvdvideo1234/UbuntuBatches/wiki/MaNGOS#3-oracle-vb-additions-independent-of-the-host--virtualbox-version-oracle-vm-virtualbox-extension-pack-
+[ref-UbuntuSources]: https://help.ubuntu.com/community/Repositories/Ubuntu
