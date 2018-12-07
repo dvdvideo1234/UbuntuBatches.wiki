@@ -2,7 +2,7 @@
 
 As some of you may know I an supporting a MaNGOS WoW server installation bash
 script on Ubuntu/Debian. I always do prefer running my WoW server on a virtual
-machine, so everything can become easy as pie when you mess it up :D
+machine, so everything can become easy as pie when you mess it up xD.
 
 The thing we will need:
 
@@ -62,14 +62,14 @@ Name it whatever you like but keep it consistent. I used `Ubuntu WoW x64`. The t
  > Go ahead and delete the IDE controller (Right-click->Delete or Del), then add a CD
  > drive to the SATA controller by clicking the CD icon with the green plus sign.
  > A prompt will appear for media selection. Click `Choose Disk` and insert the ISO
- > downloaded in [1][ref-1].
+ > downloaded in [point 1][ref-1].
  * Network
  > Configure adapter one of the network tab to bridge if you
  > have a second network card and you want your server to run on it or NAT if you don't.
  > I am gonna use `Intel Pro 1000 MT Desktop (82540EM)` as Ubuntu takes it without any drivers.
  > Now Click `OK` on the settings window to apply your changes to the Ubuntu VM.
  > Start it and follow the Ubuntu installation. until you install the Ubuntu OS
- > from the CD in [1][ref-1]. When you see the desktop showing for the first time,
+ > from the CD in [point 1][ref-1]. When you see the desktop showing for the first time,
  > open the [software sources][ref-UbuntuSources] and on `Download from` drop-down menu chose `Main server` then `Reload`.
 
 Open the terminal and type "apt-get update".
