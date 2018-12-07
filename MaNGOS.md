@@ -91,12 +91,12 @@ your folder of choice ( I will call it `SEVER` ), mark it as executable
 `sudo chmod +x config.sh` and run it. The title `TITLE` that you chose will be installed
 in the `SERVER/TITLE`. directory. Now follow the console prompt and answer the questions seen.
 If you are not using a proxy, answer `Are you using a proxy [n or <proxy:port>] ?` with `n`
-The script supports from vanilla to WotLK WoW. The script is designed to be automatic, so you do not need to [change anything manually][ref-Manually].
+The script supports from [vanilla][ref-Vanilla] to [WotLK][ref-WotLK] WoW. The script is designed to be automatic, so you do not need to [change anything manually][ref-Manually].
   
 After the installation is done. It will compile and install the MaNGOS WoW server.
 and you must extract and install the `maps` and `vmaps` yourself, so please follow
-the continued MaNGOS project [maps installation procedure here][ref-MangosInstall].
-If you are using a windows machine, just copy map extractor to your cliend and start the process.
+the continued [MaNGOS][ref-Mangos] project [maps installation procedure here][ref-MangosInstall].
+If you are using a windows machine, just copy map extractor to your client and start the process.
 
 You are practically done ;). Have fun playing in your private server. 
 
@@ -111,3 +111,6 @@ You are practically done ;). Have fun playing in your private server.
 [ref-3]: https://github.com/dvdvideo1234/UbuntuBatches/wiki/MaNGOS#3-oracle-vb-additions-independent-of-the-host--virtualbox-version-oracle-vm-virtualbox-extension-pack-
 [ref-UbuntuSources]: https://help.ubuntu.com/community/Repositories/Ubuntu
 [ref-Manually]: https://jes.al/public/wp-content/uploads/meme2.jpg
+[ref-Mangos]: https://github.com/cmangos/
+[ref-WotLK]: https://en.wikipedia.org/wiki/World_of_Warcraft:_Wrath_of_the_Lich_King
+[ref-Vanilla]: https://en.wikipedia.org/wiki/World_of_Warcraft
