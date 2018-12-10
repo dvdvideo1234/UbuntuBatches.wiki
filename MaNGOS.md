@@ -45,7 +45,7 @@ Name it whatever you like but keep it consistent. I used `Ubuntu WoW x64`. The t
     1. Tab `Motherboard`
       * Boot order: 1) Optical, 2) HDD
       * Chipset: PIIX3
-      * Pointing device: USB tablet
+      * Pointing device: PS/2 Mouse
       * Extended features: Check only (I/O APIC), (Hardware Clock in UTC Time)
     2. Tab `Processor`
       * Processor: Give it all CPUs available
