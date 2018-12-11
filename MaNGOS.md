@@ -12,7 +12,7 @@ The thing we will need:
 
 #### 3. Oracle VB additions: Independent of the host ( VirtualBox `#VERSION#` Oracle VM VirtualBox Extension Pack )
 
-#### Supported versions are found in the list below with the dedicated tile ID.
+#### Supported versions are found in the list below with the dedicated title ID.
 1. ID `0` [Vanilla](https://en.wikipedia.org/wiki/World_of_Warcraft) with repo [found here](https://github.com/cmangos/mangos-classic) and [database here](https://github.com/cmangos/classic-db)
 2. ID `1` [TBC](https://en.wikipedia.org/wiki/World_of_Warcraft:_The_Burning_Crusade) with repo [found here](https://github.com/cmangos/mangos-tbc) and [database here](https://github.com/cmangos/tbc-db)
 3. ID `2` [WotLK](https://en.wikipedia.org/wiki/World_of_Warcraft:_Wrath_of_the_Lich_King) with repo [found here](https://github.com/cmangos/mangos-wotlk) and [database here](https://github.com/cmangos/wotlk-db)
