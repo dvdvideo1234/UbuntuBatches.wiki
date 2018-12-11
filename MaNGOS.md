@@ -69,9 +69,9 @@ Name it whatever you like but keep it consistent. I used `Ubuntu WoW x64`. The t
  > I am gonna use `Intel Pro 1000 MT Desktop (82540EM)` as Ubuntu takes it without any drivers.
  > Now Click `OK` on the settings window to apply your changes to the Ubuntu VM.
  > Start it and follow the Ubuntu installation. until you install the Ubuntu OS
- > from the CD in [point 1][ref-1]. When you see the desktop showing for the first time,
- > open the [software sources][ref-UbuntuSources] and on `Download from` drop-down menu chose `Main server` then `Reload`.
-
+ > from the CD in [point 1][ref-1].
+When you see the desktop showing for the first time, open the [software sources][ref-UbuntuSources]
+and on `Download from` drop-down menu chose `Main server` then `Reload`.
 Open the terminal and type `sudo apt-get update`.
 After this, you must install [VB dependencies][ref-VBdeps]. I also have
 a script for that purpose, so download [the script][ref-VBdeps] to your home folder and
