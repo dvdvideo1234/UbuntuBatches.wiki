@@ -76,10 +76,8 @@ and on `Download from` drop-down menu chose `Main server` then `Reload`.
 Open the terminal and type `sudo apt-get update`.
 After this, you must install [VB dependencies][ref-VBdeps]. I also have
 a script for that purpose, so download [the script][ref-VBdeps] to your home folder and
-start it. It will install all the VB dependencies  
-`Do you want to install dependencies [y/n]? y`.
-Beware there will be restart needed if you chose to run the update manager  
-`Do you want to run force-update [y/n]? y`.  
+start it. It will install all the VB dependencies `Do you want to install dependencies [y/n]? y`.
+Beware there will be restart needed if you chose to run the update manager `Do you want to run force-update [y/n]? y`.
 
 Now install the [VB addition CD provided by Oracle][ref-VB] by clicking
 `Devices->Insert Guest Addition CD Image..` and hit the run button. Authorize it to proceed
