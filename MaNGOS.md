@@ -12,6 +12,12 @@ The thing we will need:
 
 #### 3. Oracle VB additions: Independent of the host ( VirtualBox `#VERSION#` Oracle VM VirtualBox Extension Pack )
 
+#### Supported versions
+1. ID `0` [Vanilla](https://en.wikipedia.org/wiki/World_of_Warcraft) with repo [found here](https://github.com/cmangos/mangos-classic) and [database here](https://github.com/cmangos/classic-db)
+2. ID `1` [TBC](https://en.wikipedia.org/wiki/World_of_Warcraft:_The_Burning_Crusade) with repo [found here](https://github.com/cmangos/mangos-tbc) and [database here](https://github.com/cmangos/tbc-db)
+3. ID `2` [WotLK](https://en.wikipedia.org/wiki/World_of_Warcraft:_Wrath_of_the_Lich_King) with repo [found here](https://github.com/cmangos/mangos-wotlk) and [database here](https://github.com/cmangos/wotlk-db)
+4. ID `3` [Cataclism](https://en.wikipedia.org/wiki/World_of_Warcraft:_Cataclysm) with repo [found here](https://github.com/cmangos/mangos-cata) and [database here](https://github.com/cmangos/cata-db)
+
 First download all the stuff above and save it to a folder of choice ( I am gonna call it `INSTALL` ).
 Go to your `INSTALL` folder and open the virtual box to install it. This is pretty straightforward,
 though if you do not like where your virtual machine HDDs are stored, you can always change it by
@@ -90,7 +96,7 @@ your folder of choice ( I will call it `SEVER` ), mark it as executable
 `sudo chmod +x config.sh` and run it. The title `TITLE` that you chose will be installed
 in the `SERVER/TITLE`. directory. Now follow the console prompt and answer the questions seen.
 If you are not using a proxy, answer `Are you using a proxy [n or <proxy:port>] ?` with `n`
-The script supports from [vanilla][ref-Vanilla] to [WotLK][ref-WotLK] WoW. The script is designed to be automatic, so you do not need to [change anything manually][ref-Manually].
+The script is designed to be automatic, so you do not need to [change anything manually][ref-Manually].
   
 After the installation is done. It will compile and install the MaNGOS WoW server.
 and you must extract and install the `maps` and `vmaps` yourself, so please follow
