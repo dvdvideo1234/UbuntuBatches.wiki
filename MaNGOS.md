@@ -70,6 +70,7 @@ Name it whatever you like but keep it consistent. I used `Ubuntu WoW x64`. The t
  > Now Click `OK` on the settings window to apply your changes to the Ubuntu VM.
  > Start it and follow the Ubuntu installation. until you install the Ubuntu OS
  > from the CD in [point 1][ref-1].
+
 When you see the desktop showing for the first time, open the [software sources][ref-UbuntuSources]
 and on `Download from` drop-down menu chose `Main server` then `Reload`.
 Open the terminal and type `sudo apt-get update`.
