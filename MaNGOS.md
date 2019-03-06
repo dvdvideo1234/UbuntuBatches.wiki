@@ -108,7 +108,7 @@ You are practically done ;). Have fun playing in your private server.
 [ref-MangosInstall]: https://github.com/cmangos/issues/wiki/Installation-Instructions
 [ref-script]: https://github.com/dvdvideo1234/UbuntuBatches/tree/master/MaNGOS
 [ref-VB]: https://www.virtualbox.org/wiki/Downloads
-[fer-VBdeps]: https://github.com/dvdvideo1234/UbuntuBatches/tree/master/VirtualBox
+[ref-VBdeps]: https://github.com/dvdvideo1234/UbuntuBatches/tree/master/VirtualBox
 [ref-Ubuntu]: https://www.ubuntu.com/download/desktop
 [ref-VBindex]: https://download.virtualbox.org/virtualbox/
 [ref-1]: https://github.com/dvdvideo1234/UbuntuBatches/wiki/MaNGOS#1-ubuntu-os-ubuntu-lts-x32-or-x64-this-is-so-called-guest-os
