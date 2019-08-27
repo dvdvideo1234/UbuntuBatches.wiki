@@ -61,9 +61,9 @@ If you use `Dynamically allocated` the virtual HDD grows in size as you install 
 ( In our case the Ubuntu ). The `Fixed size` will allocate the whole HDD on creation.
 
 #### [File location and size]
- > This tells Oracle VB where to store your virtual HDD. It must be a valid file name.
- > I personally use the name, which I create my VMs with ( "Ubuntu WoW x64" )
- > and the limit which the virtual HDD should never exceed.
+This tells Oracle VB where to store your virtual HDD. It must be a valid file name.
+I personally use the name, which I create my VMs with ( "Ubuntu WoW x64" )
+and the limit which the virtual HDD should never exceed.
 
 #### Configure VM settings
 Right click on the created machine and select [`Settings`][ref-settings] ( Ctrl+S )
