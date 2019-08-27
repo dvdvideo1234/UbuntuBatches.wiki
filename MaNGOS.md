@@ -101,7 +101,7 @@ Right click on the created machine and select [`Settings`][ref-settings] ( Ctrl+
     blue triangle that sais `Advanced` and change `Adapter Type` to `Intel Pro 1000 MT Desktop (82540EM)`
     as the Ubuntu takes it without any drivers.  
  6. Configuring the `Shared Folders`.
-  * Click on the buttin with the `folder +` sign.  
+  * Click on the button with the blue folder `+` sign.  
     An `Add Share` dialog will appear.  
     In `Folder Path` drop down menu select `Other...`
     Give it the location of your client. This becomes handy later.  
@@ -141,11 +141,11 @@ the continued MaNGOS project maps [installation procedure here][ref-maps].
 #### Extractiong client data
 For the sake of the totorial I will use the `nix*` extraction procedre, but with a bit of trickery.
 The script for extracting the maps is called `ExtractResources.sh` and it will probably fail in
-`GitBash` and `Cygwin` if you compiler the included map extraction tools under Ubuntu.
+`GitBash` and `Cygwin` if you compile the included map extraction tools under Ubuntu.
 That's why I created a [`shared folder`][ref-sharef] with the client as separate drive for the Ubuntu to 
 access when I configured the [`Shared Folders`][ref-sharef] option in the VM settings.
 Now open a root GUI explorer via `suto nautilus` in the terminal. This will open the nautilus explorer
-with root privileves as the `VM` shared folder drive is owned by the root user. Now copy the map
+with root privileges as the `VM` shared folder drive is owned by the root user. Now copy the map
 extracting tools in the root folder of of thle client where `WoW.exe` is located and start
 `./ExtractResources.sh`. This will create a bunch of folders like `maps`, `vmaps`, `mmaps`, `dbc`,
 `Cameras`, `Buildings`. Beware that `mmaps` and `vmaps` take very long to extract.
