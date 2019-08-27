@@ -41,7 +41,7 @@ the other way around.
 
 #### Creating the VM
 We are now done, so go ahead and create a virtual machine.
-Name it whatever you like but keep it consistent ( I used `Ubuntu 16.04 WoW x64` ). The type must be
+Name it whatever you like but keep it consistent ( I used `Ubuntu WoW x64` ). The type must be
 `Linux` and the version `Ubuntu x32 or x64` depending on point [`[1]`][ref-1] ). Click `Next`
 
 #### `[Memory]`
@@ -62,7 +62,7 @@ If you use `Dynamically allocated` the virtual HDD grows in size as you install 
 
 #### [File location and size]
  > This tells Oracle VB where to store your virtual HDD. It must be a valid file name.
- > I personally use the name, which I create my VMs with ( "Ubuntu 16.04 WoW x64" )
+ > I personally use the name, which I create my VMs with ( "Ubuntu WoW x64" )
  > and the limit which the virtual HDD should never exceed.
 
 #### Configure VM settings
