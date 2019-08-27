@@ -8,7 +8,7 @@ machine, so everything can become easy as pie when you mes it up :D
 
 #### The thing we will need:
 
-1. [`Ubuntu 16.04 x32 or x64`][ref-1]
+1. [`Ubuntu x32 or x64`][ref-1]
  This is so called `GUEST OS`
 
 2. [`Oracle virtual box`][ref-2]
