@@ -166,7 +166,7 @@ I make, because the onboard LAN is more vulnerable to PoE fails in Bulgaria and 
 #### Open application dedicated ports
 If you [have a router][ref-router], you have to open the ports in its [`application virtual server`][ref-vir-srv]
 function somewhere in the settings. I have two routers sequentially attached to each other, so you need to open
-the ports in these that are not configured as [DMZ][ref-dmz]. The executable `WoW.exe` need the following ports
+the ports in these that are not configured in [DMZ][ref-dmz]. The executable `WoW.exe` need the following ports
 provided below. You need to open the
 `TCP` and `UTP` routes:
 ```
@@ -193,10 +193,10 @@ Now you are ready to configure the `NAT` port forwarding, so give it [the ports 
 You can see how to configure the `NAT` forwarding in the table below for port `3724` which is used
 for gameplay. Do the same thing for [all ports][ref-port-list].
 
-| Name |Protocol|Host IP|Host port|Guest port|Guest port|
-|------|--------|-------|---------|----------|----------|
-| WoW  |TCP     |       |3724     |          |3724      |
-| WoW  |UDP     |       |3724     |          |3724      |
+| Name |Protocol|Host IP|Host port|Guest IP|Guest port|
+|------|--------|-------|---------|--------|----------|
+| WoW  |TCP     |       |3724     |        |3724      |
+| WoW  |UDP     |       |3724     |        |3724      |
 
 #### Realmlist setup in the database
 If you bridged the network card like above, install the package `net-tools` using `sudo apt-get install net-tools`
