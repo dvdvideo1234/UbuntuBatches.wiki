@@ -188,6 +188,7 @@ so you must enter a port two times both for `TCP` and `UTP`. The columns are des
   * `Horst port:` This is the port on the `HOST` which runs the VM.
   * `Guest IP  :` This is the IP of the `GUEST` machine which runs the server. Leave it blank.
   * `Guest port:` This is the `GUEST` application internal port.
+
 Now you are ready to configure the `NAT` port forwarding, so give it [the ports listed above][ref-port-list].
 You can see how to configure the `NAT` forwarding in the table below for port 3724. Do the same thing for [all ports][ref-port-list].
 
