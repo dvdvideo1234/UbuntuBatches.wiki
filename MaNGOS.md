@@ -190,7 +190,8 @@ so you must enter a port two times both for `TCP` and `UTP`. The columns are des
   * `Guest port:` This is the `GUEST` application internal port.
 
 Now you are ready to configure the `NAT` port forwarding, so give it [the ports listed above][ref-port-list].
-You can see how to configure the `NAT` forwarding in the table below for port 3724. Do the same thing for [all ports][ref-port-list].
+You can see how to configure the `NAT` forwarding in the table below for port `3724` which is used
+for gameplay. Do the same thing for [all ports][ref-port-list].
 
 | Name |Protocol|Host IP|Host port|Guest port|Guest port|
 |------|--------|-------|---------|----------|----------|
