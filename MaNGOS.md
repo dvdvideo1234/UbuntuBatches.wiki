@@ -25,7 +25,7 @@ machine, so everything can become easy as pie when you mes it up :D
 5. ID `4` [`Mists of Pandaria`](https://en.wikipedia.org/wiki/World_of_Warcraft:_Mists_of_Pandaria) with repo [found here](https://github.com/cmangos/mangos-mop) and [database here](https://github.com/cmangos/mop-db)
 6. ID `5` [`Legion`](https://en.wikipedia.org/wiki/World_of_Warcraft:_Legion) with repo [found here](https://github.com/cmangos/mangos-legion) and [database here](https://github.com/cmangos/legion-db)
 
-#### Unavailable optoions
+#### Unavailable options
 1. `Cataclism` is not yet supported because it does not have database in the repo.
 2. `Mists of Pandaria` does not have dedicated repositories and database.
 3. `Legion` does not have dedicated repositories and database.
@@ -143,32 +143,65 @@ After the installation is done. It will compile and install the `CMaNGOS` WoW se
 and you must extract and install the maps and vmaps yourself, so please follow
 the continued MaNGOS project maps [installation procedure here][ref-maps].
 
-#### Extractiong client data
-For the sake of the totorial I will use the `nix*` extraction procedre, but with a bit of trickery.
+#### Extracting client data
+For the sake of the totorial I will use the `nix*` extraction procedure, but with a bit of trickery.
 The script for extracting the maps is called `ExtractResources.sh` and it will probably fail in
-`GitBash` and `Cygwin` if you compile the included map extraction tools under Ubuntu.
+[`GitBash`][ref-git-bash] and [`Cygwin`][ref-cygwin] if you compile the included map extraction tools under Ubuntu.
 That's why I created a [`shared folder`][ref-sharef] with the client as separate drive for the Ubuntu to 
 access when I configured the [`Shared Folders`][ref-sharef] option in the VM settings.
-Now open a root GUI explorer via `suto nautilus` in the terminal. This will open the nautilus explorer
+Now open a root GUI explorer via `suto nautilus` in the terminal. This will open the `nautilus` explorer
 with root privileges as the `VM` shared folder drive is owned by the root user. Now copy the map
-extracting tools in the root folder of of thle client where `WoW.exe` is located and start
+extracting tools in the root folder of the client where `WoW.exe` is located and then start
 `./ExtractResources.sh`. This will create a bunch of folders like `maps`, `vmaps`, `mmaps`, `dbc`,
 `Cameras`, `Buildings`. Beware that `mmaps` and `vmaps` take very long to extract.
 Copy these to `TITLE/run` when they are done extracting.
 
 #### Assigning a network card (If available)
-If you nave additional network card like I do, go to your [VM settings][ref-settings] and change the
+If you have additional network card like I do, go to your [VM settings][ref-settings] and change the
 network type `Attached to` from `NAT` to `Bridged adapter`. This will expose your other network
 card to the VM internally. For example I have two cards `Realtek RTL8111E` [integeated in the MB][ref-MB] and
 [`Intel CT Desktop 1Gb PCIE x1`][ref-LAN]. The intel is my daily driver and the realtek I bridbe to the VMs
 I make, because the onboard LAN is more vulnerable to PoE fails in Bulgaria and may fry the [MB][ref-MB].
 
+#### Open application dedicated ports
+If you [have a router][ref-router], you have to open the ports in its [`application virtual server`][ref-vir-srv]
+function somewhere in the settings. I have two routers sequentially attached to each other, so you need to open
+the ports in these that are not configured as [DMZ][ref-dmz]. The executable `WoW.exe` need the following ports
+provided below. You need to open the
+`TCP` and `UTP` routes:
+```
+    TCP: 1119-1120,3724,4000,6112-6114
+    UDP: 1119-1120,3724,4000,6112-6114
+```
+
+#### Configure for `NAT`
+If you are using a `NAT`, it is just like another router layer between the `GUEST` and the `HOST`. In virtual box, you
+can find the option in the VM [`settings`][ref-settings], where the network setup options are located being `Settings -> Network ->
+Adapter#` ( Usually `Adapter 1` to `Adapter 4`). In the dedicated adapter number, I am using `Adapter 1` for my VM wired connection.
+In the adapter dedicated settings Change `Attached to:` to `NAT`. Click on the blue triangle `Advanced` to expand it. In the drop-down
+menu `Adapter Type:` select `Intel Pro 1000 MT Desktop (82540EM)` ( The one we used when we created the VM ). Click on the
+`Port Forwarding` button. It will open a window where you must enter your port list. Be aware that there is no option for port range
+so you must enter a port two times both for `TCP` and `UTP`. The columns are described below what they do:
+  * `Name      :` This is the application you will use the port for. I'll put `WoW`.
+  * `Protocol  :` This is the application protocol. I will put one for `UTP` and one for `TCP`.
+  * `Host IP   :` This is the IP of the `HOST` which runs the VM. Leave it blank.
+  * `Horst port:` This is the port on the `HOST` which runs the VM.
+  * `Guest IP  :` This is the IP of the `GUEST` machine which runs the server. Leave it blank.
+  * `Guest port:` This is the `GUEST` application internal port.
+Now you are ready to configure the `NAT` port forwarding, so give it [the ports listed above][ref-port-list].
+You can see how to configure the `NAT` forwarding in the table below for port 3724. Do the same thing for [all ports][ref-port-list].
+
+| Name |Protocol|Host IP|Host port|Guest port|Guest port|
+|------|--------|-------|---------|----------|----------|
+| WoW  |TCP     |       |3724     |          |3724      |
+| WoW  |UDP     |       |3724     |          |3724      |
+
 #### Realmlist setup in the database
-If you are using `NAT`, just skip this step, otherwise if you bridged the network
-card like above, install the package `net-tools` using `sudo apt-get install net-tools`
+If you bridged the network card like above, install the package `net-tools` using `sudo apt-get install net-tools`
 and run `ifconfig` in the terminal. It will show you the IP address of your bridged card
 assigned by your router. For example this is mine `inet 10.0.2.15`. You must set the ralmlist IP to that IP, where
 the `TITLE` value is located in front of the data table. After you are done, restart the server.
+If you have a [public IP address][ref-public] provided by your [ISP][ref-isp], you can directly store it in the database.
 ```
 mysql> show databases;
 +--------------------+
@@ -215,6 +248,8 @@ to [`Data/enUS/realmlist.wtf`][ref-realm] and change it to whatever you
 updated [in the previous step][ref-db-rlm-upd] ( ex. `10.0.2.15` ).
 Start the client from `WoW.exe`, not `Launcher.exe` !
 
+[ref-isp]: https://en.wikipedia.org/wiki/Internet_service_provider
+[ref-public]: https://www.showmyipaddress.eu/
 [ref-1]: https://www.ubuntu.com/download/desktop
 [ref-2]: https://www.virtualbox.org/wiki/Downloads
 [ref-3]: https://www.virtualbox.org/wiki/Downloads
@@ -228,3 +263,9 @@ Start the client from `WoW.exe`, not `Launcher.exe` !
 [ref-MB]: https://www.asrock.com/mb/AMD/970%20Extreme4/
 [ref-realm]: https://www.wikihow.com/Set-a-Realmlist-for-World-of-Warcraft
 [ref-db-rlm-upd]: https://github.com/dvdvideo1234/UbuntuBatches/wiki/MaNGOS#realmlist-setup-in-the-database
+[ref-git-bash]: https://git-scm.com/downloads
+[ref-cygwin]: https://www.cygwin.com/
+[ref-router]: https://www.tp-link.com/us/business-networking/vpn-router/tl-r600vpn/
+[ref-vir-srv]: http://screenshots.portforward.com/routers/TP-Link/TL-R600VPN/Virtual_Servers.htm
+[ref-dmz]: https://en.wikipedia.org/wiki/DMZ_(computing)
+[ref-port-list]: https://github.com/dvdvideo1234/UbuntuBatches/blob/master/MaNGOS/virtualbox.md#open-application-dedicated-ports
