@@ -83,7 +83,7 @@ Right click on the created machine and select [`Settings`][ref-settings] ( `Ctrl
       * Pointing device: USB tablet  
       * Extended features: Check only `I/O APIC`, `Hardware Clock in UTC Time`  
     2. **Tab `Processor`**
-      * `Processor`: Give it CPU cores as power of two, but less than total ( I have `6` cores on my [`Phenom 1090T`][ref-phenom], so I went with `4` for the VM )
+      * `Processor(s)`: Give it CPU cores as power of two, but less than total ( I have `6` cores on my [`Phenom 1090T`][ref-phenom], so I went with `4` for the VM )
       * `Execution cap`: Keep the execution cap at `100%`. It always works better with less than the actual cores and topped execution cap.
       * Enable `PAE/NX` checked, to expose the PAE address to the VM.  
     3. **Tab `Acceleration`**
