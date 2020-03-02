@@ -88,8 +88,8 @@ Right click on the created machine and select [`Settings`][ref-settings] ( `Ctrl
       * Enable `PAE/NX` checked, to expose the PAE address to the VM.  
     3. **Tab `Acceleration`**
       * `Paravirtualization interface` Drop down, select `KVM` ( Kernel based VM )  
-      * Enable `Nested VT-x/AMD-V` checked, if you have CPU VM acceleration (I do have AMD-V)  
-      * Enable `Nested paging` checked, if you have CPU VM acceleration (I do have AMD-V)  
+      * Enable `Nested VT-x/AMD-V` checked, if you have CPU VM acceleration (I do have `AMD-V`)  
+      * Enable `Nested paging` checked, if you have CPU VM acceleration (I do have `AMD-V`)  
  3. Configuring the `Display`
     1. **Tab `Screen`**
       * Video memory: `128` or `64` `MB` is quite good as we are making a server after all . 
