@@ -83,13 +83,13 @@ Right click on the created machine and select [`Settings`][ref-settings] ( `Ctrl
       * Pointing device: USB tablet  
       * Extended features: Check only `I/O APIC`, `Hardware Clock in UTC Time`  
     2. **Tab `Processor`**
-      * `Processor`: Give CPU cores as power of two, but less than total ( I have `6` cores on my [`Phenom 1090T`][ref-phenom], so I went with `4` for the VM )
+      * `Processor`: Give it CPU cores as power of two, but less than total ( I have `6` cores on my [`Phenom 1090T`][ref-phenom], so I went with `4` for the VM )
       * `Execution cap`: Keep the execution cap at `100%`. It always works better with less than the actual cores and topped execution cap.
       * Enable `PAE/NX` checked, to expose the PAE address to the VM.  
     3. **Tab `Acceleration`**
       * `Paravirtualization interface` Drop down, select `KVM` ( Kernel based VM )  
-      * Enable `Nested VT-x/AMD-V` checked, if you have CPU VM acceleration ( I do, but you may not )  
-      * Enable `Nested paging` checked, if you have CPU VM acceleration ( I do, but you may not )  
+      * Enable `Nested VT-x/AMD-V` checked, if you have CPU VM acceleration  
+      * Enable `Nested paging` checked, if you have CPU VM acceleration  
  3. Configuring the `Display`
     1. **Tab `Screen`**
       * Video memory: `128` or `64` `MB` is quite good as we are making a server after all . 
