@@ -157,6 +157,17 @@ extracting tools in the root folder of the client where `WoW.exe` is located and
 `Cameras`, `Buildings`. Beware that `mmaps` and `vmaps` take very long to extract.
 Copy these to `TITLE/run` when they are done extracting.
 
+### Applying data directory in the configuration
+
+After you copy the server content, you must not forget to update the [mangos configuration][ref-mangosd-conf]
+stored in in the `TITLE/run` under `mangosd.conf`. In this file you must search for `mangosd.conf/DataDir = "."`.
+Update the value with the full path to the `run` folder including. You can extract this information by executing
+`echo $PWD` inside the `run` folder in the terminal. When you obtain the path, you will have something similar
+to this as for the sake of the tutorial I installed the server in the `Documents` folder of the dedicated user:
+```
+  DataDir = "/home/mangos/Documents/UbuntuBatches/MaNGOS/classic/run"
+```
+
 #### Assigning a network card (If available)
 If you have additional network card like I do, go to your [VM settings][ref-settings] and change the
 network type `Attached to` from `NAT` to `Bridged adapter`. This will expose your other network
@@ -167,12 +178,14 @@ I make, because the onboard LAN is more vulnerable to PoE fails in Bulgaria and 
 #### Open application dedicated ports
 If you [have a router][ref-router], you have to open the ports in its [`application virtual server`][ref-vir-srv]
 function somewhere in the settings. I have two routers sequentially attached to each other, so you need to open
-the ports in these that are not configured in [DMZ][ref-dmz]. The executable `WoW.exe` need the following ports
-provided below. You need to open the
-`TCP` and `UTP` routes:
+the ports in these that are not configured in [DMZ][ref-dmz]. Besides general port forwarding you also need to open
+dedicated port to the world itself . You can find such information in the [mangos world configuration file][ref-mangosd-conf].
+This value must correspond to the [realm `port`][ref-world-port] [stored in the database][ref-world] ( def. `8085` ).
+The game play realm port can be found in the [dedicated realm configuration file][ref-realmd-conf] ( def. `3724` ).
+The executable `WoW.exe` needs the following ports provided below. You need to open the `TCP` and `UTP` routes:
 ```
-    TCP: 1119-1120,3724,4000,6112-6114
-    UDP: 1119-1120,3724,4000,6112-6114
+  TCP: 1119-1120,(realmd.conf/RealmServerPort:3724),4000,6112-6114,(mangosd.conf/WorldServerPort=realmd.realmlist.port:8085)
+  UDP: 1119-1120,(realmd.conf/RealmServerPort:3724),4000,6112-6114,(mangosd.conf/WorldServerPort=realmd.realmlist.port:8085)
 ```
 
 #### Configure for `NAT`
@@ -251,6 +264,10 @@ to [`Data/enUS/realmlist.wtf`][ref-realm] and change it to whatever you
 updated [in the previous step][ref-db-rlm-upd] ( ex. `10.0.2.15` ).
 Start the client from `WoW.exe`, **_`NOT`_** `Launcher.exe` !
 
+[ref-realmd-conf]: https://github.com/cmangos/mangos-wotlk/blob/master/src/realmd/realmd.conf.dist.in
+[ref-mangosd-conf]: https://github.com/cmangos/mangos-wotlk/blob/master/src/mangosd/mangosd.conf.dist.in
+[ref-world]: https://github.com/cmangos/issues/wiki/Realmlist
+[ref-world-port]: https://github.com/cmangos/issues/wiki/Realmlist#port
 [ref-isp]: https://en.wikipedia.org/wiki/Internet_service_provider
 [ref-public]: https://www.showmyipaddress.eu/
 [ref-1]: https://www.ubuntu.com/download/desktop
